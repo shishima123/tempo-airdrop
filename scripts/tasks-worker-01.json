@@ -1,0 +1,64 @@
+[
+  {
+    "id": "web-search",
+    "name": "Tim kiem tin tuc",
+    "service": "Web Search",
+    "method": "POST",
+    "url": "https://your-tempo-proxy.example.com/search",
+    "payload": { "q": "" },
+    "randomize": {
+      "q": [
+        "bitcoin news today",
+        "ethereum updates this week",
+        "solana DeFi latest",
+        "AI breakthroughs this week",
+        "open source projects trending",
+        "cloud computing news today",
+        "stablecoin regulation update",
+        "Layer 2 scaling news",
+        "Tempo blockchain payments",
+        "developer tools 2026"
+      ]
+    }
+  },
+  {
+    "id": "crypto-prices",
+    "name": "Kiem tra gia coin",
+    "service": "Price API",
+    "method": "POST",
+    "url": "https://your-tempo-proxy.example.com/prices",
+    "payload": {
+      "ids": "",
+      "vs_currencies": "usd",
+      "include_24hr_change": true
+    },
+    "randomize": {
+      "ids": [
+        "bitcoin,ethereum,solana",
+        "toncoin,sui,near",
+        "dogecoin,pepe,bonk",
+        "arbitrum,optimism,base",
+        "aptos,avalanche,polygon",
+        "render,fetch-ai,bittensor"
+      ]
+    }
+  },
+  {
+    "id": "read-blog",
+    "name": "Doc noi dung blog",
+    "service": "Extractor",
+    "method": "POST",
+    "url": "https://your-tempo-proxy.example.com/extract",
+    "payload": { "urls": [] },
+    "randomize": {
+      "urls": [
+        ["https://news.ycombinator.com"],
+        ["https://techcrunch.com"],
+        ["https://blog.google/technology/ai"],
+        ["https://stripe.com/blog"],
+        ["https://blog.ethereum.org"],
+        ["https://vitalik.eth.limo"]
+      ]
+    }
+  }
+]

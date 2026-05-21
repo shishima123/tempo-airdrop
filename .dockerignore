@@ -1,0 +1,7 @@
+node_modules
+runtime
+.git
+.gitignore
+*.log
+notion_raw.json
+.DS_Store

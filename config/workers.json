@@ -1,0 +1,46 @@
+{
+  "workers": [
+    {
+      "id": "worker-01",
+      "port": 3001,
+      "walletDir": "./runtime/worker-01/wallet",
+      "stateDir": "./runtime/worker-01/state",
+      "logsDir": "./runtime/worker-01/logs",
+      "resultsDir": "./runtime/worker-01/results",
+      "alertsDir": "./runtime/worker-01/alerts",
+      "payloadsDir": "./runtime/worker-01/payloads",
+      "tasksFile": "./scripts/tasks-worker-01.json",
+      "channel": "worker-01",
+      "balance": {
+        "lowThresholdUsdc": 1.0,
+        "stopThresholdUsdc": 0.25,
+        "checkEveryNTasks": 5
+      },
+      "profile": {
+        "taskMode": "research",
+        "notes": "vi rieng cho worker-01"
+      }
+    },
+    {
+      "id": "worker-02",
+      "port": 3002,
+      "walletDir": "./runtime/worker-02/wallet",
+      "stateDir": "./runtime/worker-02/state",
+      "logsDir": "./runtime/worker-02/logs",
+      "resultsDir": "./runtime/worker-02/results",
+      "alertsDir": "./runtime/worker-02/alerts",
+      "payloadsDir": "./runtime/worker-02/payloads",
+      "tasksFile": "./scripts/tasks-worker-02.json",
+      "channel": "worker-02",
+      "balance": {
+        "lowThresholdUsdc": 1.0,
+        "stopThresholdUsdc": 0.25,
+        "checkEveryNTasks": 5
+      },
+      "profile": {
+        "taskMode": "news",
+        "notes": "vi rieng cho worker-02 (ca dem)"
+      }
+    }
+  ]
+}

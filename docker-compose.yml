@@ -1,0 +1,34 @@
+services:
+  worker-01:
+    build: .
+    image: tempo-worker:latest
+    container_name: tempo-worker-01
+    working_dir: /app
+    command: ["node", "scripts/scheduler.mjs"]
+    restart: unless-stopped
+    volumes:
+      - ./:/app
+      - tempo-wallet-01:/root/.tempo
+    environment:
+      - WORKER_ID=worker-01
+      - TEMPO_HOME=/root/.tempo
+      - TZ=Asia/Bangkok
+
+  worker-02:
+    build: .
+    image: tempo-worker:latest
+    container_name: tempo-worker-02
+    working_dir: /app
+    command: ["node", "scripts/scheduler.mjs"]
+    restart: unless-stopped
+    volumes:
+      - ./:/app
+      - tempo-wallet-02:/root/.tempo
+    environment:
+      - WORKER_ID=worker-02
+      - TEMPO_HOME=/root/.tempo
+      - TZ=Asia/Bangkok
+
+volumes:
+  tempo-wallet-01:
+  tempo-wallet-02:

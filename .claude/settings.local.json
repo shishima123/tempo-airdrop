@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:lopsided-collision-1d6.notion.site)",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36\" \"https://lopsided-collision-1d6.notion.site/H-ng-d-n-x-y-d-ng-Worker-Bot-v-i-Tempo-341bb85ba7c380419373c4f64047617e\" -o /tmp/notion.html)",
+      "Read(//tmp/**)",
+      "Bash(grep -oE 'pageId[^,}]{1,80}' /tmp/notion.html)",
+      "Bash(grep -oE 'spaceId[^,}]{1,80}' /tmp/notion.html)",
+      "Bash(curl -sL -X POST https://lopsided-collision-1d6.notion.site/api/v3/loadPageChunk -H 'Content-Type: application/json' -H 'User-Agent: Mozilla/5.0' -d '{\"pageId\":\"341bb85b-a7c3-8041-9373-c4f64047617e\",\"limit\":100,\"cursor\":{\"stack\":[]},\"chunkNumber\":0,\"verticalColumns\":false}' -o /tmp/notion.json)",
+      "Bash(node -e ' *)",
+      "Bash(rm -f ./notion_raw.json /tmp/notion.html /tmp/notion.json; ls -la \"d:/Development/Nodejs/tempo-airdrop\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}

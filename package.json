@@ -1,0 +1,18 @@
+{
+  "name": "tempo-worker-bot",
+  "version": "1.0.0",
+  "description": "Worker bot tu dong goi API tra phi bang USDC qua Tempo CLI",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/scheduler.mjs",
+    "log": "node scripts/check-log.mjs",
+    "relogin": "node scripts/relogin.mjs",
+    "up": "docker compose up -d",
+    "down": "docker compose down",
+    "logs": "docker compose logs -f"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

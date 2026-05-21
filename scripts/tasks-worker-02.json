@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tech-news",
+    "name": "Tim kiem tin cong nghe",
+    "service": "Web Search",
+    "method": "POST",
+    "url": "https://your-tempo-proxy.example.com/search",
+    "payload": { "q": "" },
+    "randomize": {
+      "q": [
+        "AI agents news",
+        "robotics breakthrough 2026",
+        "Apple developer announcements",
+        "Nvidia GPU roadmap",
+        "open source LLM release",
+        "startup funding rounds today",
+        "Web3 gaming trends",
+        "data engineering best practices"
+      ]
+    }
+  },
+  {
+    "id": "fx-rates",
+    "name": "Kiem tra ty gia",
+    "service": "FX API",
+    "method": "GET",
+    "url": "https://your-tempo-proxy.example.com/fx",
+    "payload": { "base": "USD", "symbols": "" },
+    "randomize": {
+      "symbols": [
+        "VND,JPY,KRW",
+        "EUR,GBP,CHF",
+        "SGD,THB,IDR",
+        "AUD,CAD,NZD"
+      ]
+    }
+  },
+  {
+    "id": "summarize-url",
+    "name": "Tom tat noi dung URL",
+    "service": "Summarizer",
+    "method": "POST",
+    "url": "https://your-tempo-proxy.example.com/summarize",
+    "payload": { "url": "" },
+    "randomize": {
+      "url": [
+        "https://en.wikipedia.org/wiki/Stablecoin",
+        "https://en.wikipedia.org/wiki/Payment_processor",
+        "https://en.wikipedia.org/wiki/USDC",
+        "https://en.wikipedia.org/wiki/Layer_2_(networking)"
+      ]
+    }
+  }
+]
